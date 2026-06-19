@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="logo.png">
+<title>Khushbu Sewa Sansthan</title>
+
+<style>
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    color: #0a66c2;
+}
+
+.logo img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+body{color:#333;}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 6%;
+    background:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{font-weight:bold;color:#0a66c2;}
+
+.menu{
+    display:flex;
+    gap:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#333;
+}
+
+/* MOBILE MENU */
+.hamburger{
+    display:none;
+    font-size:24px;
+    cursor:pointer;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:50px 6%;
+    background:#f5f9ff;
+}
+
+.hero-text{max-width:500px;}
+.hero img{width:40%;border-radius:10px;}
+
+.btn{padding:12px 20px;margin-top:10px;border:none;cursor:pointer;}
+.primary{background:#0a66c2;color:white;}
+.secondary{border:2px solid #0a66c2;color:#0a66c2;background:none;}
+
+/* SECTION */
+section{padding:60px 6%;}
+.title{text-align:center;margin-bottom:30px;}
+
+/* WORK */
+.work-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.work-card{background:#f5f9ff;border-radius:10px;overflow:hidden;}
+.work-card img{width:100%;height:180px;object-fit:cover;}
+.work-card div{padding:15px;}
+
+/* GALLERY */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:10px;
+}
+.gallery img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+    background:#f5f9ff;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+/* IMPACT */
+.impact{background:#0a66c2;color:white;text-align:center;}
+.impact-grid{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+.impact-grid div{margin:15px;}
+.impact-grid h3{font-size:32px;}
+
+/* CONTACT */
+.contact{text-align:center;}
+.contact button{background:green;color:white;padding:12px 20px;border:none;margin-top:10px;}
+
+/* QR */
+.qr{
+    position:fixed;
+    top:0;left:0;width:100%;height:100%;
+    background:rgba(0,0,0,0.6);
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+.qr-box{background:white;padding:20px;border-radius:10px;text-align:center;}
+.qr-box img{width:200px;}
+
+/* FOOTER */
+footer{text-align:center;padding:20px;background:#111;color:white;}
+
+/* MOBILE */
+@media(max-width:768px){
+    .menu{display:none;flex-direction:column;background:white;position:absolute;top:60px;right:0;width:200px;padding:20px;}
+    .menu.show{display:flex;}
+    .hamburger{display:block;}
+    .hero{flex-direction:column;text-align:center;}
+    .hero img{width:90%;margin-top:20px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+   <div class="logo">
+    <img src="logo.png" alt="logo">
+    <span>Khushbu Sewa Sansthan</span>
+</div>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+    <div class="menu" id="menu">
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="impact.html">Impact</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Rebuilding Lives Through Education</h2>
+        <p>Creating awareness and bringing children back to school.</p>
+        <button class="btn primary" onclick="openQR()">Support Us</button>
+        <button class="btn secondary" onclick="scrollToSection('work')">Explore</button>
+    </div>
+    <img src="image.png">
+</section>
+
+<section id="work">
+    <div class="title"><h2>Our Work</h2></div>
+    <div class="work-grid">
+        <div class="work-card">
+            <img src="khushbu 13.jpeg">
+            <div><h3>Awareness</h3><p>Village campaigns for education.</p></div>
+        </div>
+        <div class="work-card">
+            <img src="khushbu 9.jpeg">
+            <div><h3>Re-enrollment</h3><p>Helping dropouts return.</p></div>
+        </div>
+        <div class="work-card">
+            <img src="khushbu 21.jpeg">
+            <div><h3>Women Support</h3><p>Empowering women.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <div class="title"><h2>Gallery</h2></div>
+    <div class="gallery">
+        <img src="khushbu 10.jpeg">
+        <img src="khushbu 11.jpeg">
+        <img src="khushbu 12.jpeg">
+        <img src="khushbu 13.jpeg">
+    </div>
+</section>
+
+<section>
+    <div class="title"><h2>Voices</h2></div>
+    <div class="testimonial">“Because of this NGO, my daughter is back in school.”</div>
+    <div class="testimonial">“They helped our village understand education.”</div>
+</section>
+
+<section id="impact" class="impact">
+    <h2>Impact</h2>
+    <div class="impact-grid">
+        <div><h3 id="kids">0</h3><p>Children</p></div>
+        <div><h3 id="villages">0</h3><p>Villages</p></div>
+        <div><h3 id="women">0</h3><p>Women</p></div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Support Awareness</h2>
+    <p>Help us reach more lives.</p>
+    <button onclick="openQR()">Donate QR</button>
+</section>
+
+<footer> <p><strong>Contact Us:</strong> Phone: <a href="tel:+919554465217">+91 9554465217</a> | Email: <a href="khushbusewasansthan00@gmail.com">khushbusewasansthan00@gmail.com</a> | WhatsApp: <a href="https://wa.me/919554465217?text=Hello%20Khushbu%20Seva%20Sansthan">Chat with us</a></p>
+
+    <p>&copy; 2026 Khushbu Seva Sansthan</p></footer>
+
+<!-- QR -->
+<div class="qr" id="qr">
+    <div class="qr-box">
+        <h3>Scan to Support</h3>
+        <img src="qr.png">
+        <br><br>
+        <button onclick="closeQR()">Close</button>
+    </div>
+</div>
+
+<script>
+function toggleMenu(){
+    document.getElementById("menu").classList.toggle("show");
+}
+
+function scrollToSection(id){
+    document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+
+function openQR(){
+    document.getElementById("qr").style.display="flex";
+}
+function closeQR(){
+    document.getElementById("qr").style.display="none";
+}
+
+/* COUNTER */
+let started=false;
+window.addEventListener("scroll",()=>{
+    let sec=document.getElementById("impact");
+    if(sec.getBoundingClientRect().top < window.innerHeight && !started){
+        started=true;
+        animate("kids",2000);
+        animate("villages",45);
+        animate("women",1600);
+    }
+});
+
+function animate(id,end){
+    let c=0;
+    let i=setInterval(()=>{
+        c+=end/50;
+        if(c>=end){c=end;clearInterval(i);}
+        document.getElementById(id).innerText=Math.floor(c);
+    },30);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery - Khushbu Sewa Sansthan</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: #111;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.navbar a:hover {
+  color: #f4b400;
+}
+
+/* ===== HERO ===== */
+.hero {
+  background: url('https://cdn.sanity.io/images/juzvn5an/release-adp/5a60af7870e1cab1869d779b8c1b11285f6df9e6-2800x1576.jpg?w=3840') no-repeat center/cover;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+/* ===== FILTER BUTTONS ===== */
+.filters {
+  text-align: center;
+  padding: 20px;
+}
+
+.filters button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+}
+
+.filters button.active,
+.filters button:hover {
+  background: #f4b400;
+}
+
+/* ===== GALLERY GRID ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== LIGHTBOX ===== */
+.lightbox {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 80%;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #111;
+  color: white;
+  
+}
+</style>
+</head>
+
+<body>
+
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <h1>Gallery</h1>
+  <p>Moments of change, captured in action</p>
+</div>
+
+
+
+<br><br><BR>
+<!-- ===== GALLERY ===== -->
+<div class="gallery">
+
+  <!-- Education -->
+  <img src="khushbu a.jpeg" class="education" onclick="openLightbox(this.src)">
+  <img src="khushbu b.jpeg" class="education" onclick="openLightbox(this.src)">
+
+  <!-- Women -->
+  <img src="khushbu c.jpeg" class="women" onclick="openLightbox(this.src)">
+  <img src="khushbu d.jpeg" class="women" onclick="openLightbox(this.src)">
+
+  <!-- Community -->
+  <img src="khusbu e.jpeg" class="community" onclick="openLightbox(this.src)">
+  
+</div>
+
+<div class="gallery">
+
+  
+  <!-- Education -->
+  <img src="khushbu f.jpeg" class="education" onclick="openLightbox(this.src)">
+  <img src="khushbu g.jpeg" class="education" onclick="openLightbox(this.src)">
+
+  <!-- Women -->
+  <img src="khushbu h.jpeg" class="women" onclick="openLightbox(this.src)">
+  <img src="khushbu i.jpeg" class="women" onclick="openLightbox(this.src)">
+
+  <!-- Community -->
+  <img src="khushbu j.jpeg" class="community" onclick="openLightbox(this.src)">
+  
+</div><div class="gallery"><!-- Education -->
+  <img src="khushbu k.jpeg" class="education" onclick="openLightbox(this.src)">
+  <img src="khushbu l.jpeg" class="education" onclick="openLightbox(this.src)">
+
+  <!-- Women -->
+  <img src="khushbu m.jpeg" class="women" onclick="openLightbox(this.src)">
+  <img src="khushbu n.jpeg" class="women" onclick="openLightbox(this.src)">
+
+  <!-- Community -->
+  <img src="khushbu o.jpeg" class="community" onclick="openLightbox(this.src)">
+  
+</div><div class="gallery"><!-- Education -->
+  <img src="khushbu p.jpeg" class="education" onclick="openLightbox(this.src)">
+  <img src="khushbu q.jpeg" class="education" onclick="openLightbox(this.src)">
+
+  <!-- Women -->
+  <img src="khushbu r.jpeg" class="women" onclick="openLightbox(this.src)">
+  <img src="khushbu s .jpeg" class="women" onclick="openLightbox(this.src)">
+
+  <!-- Community -->
+  <img src="khushbu t .jpeg" class="community" onclick="openLightbox(this.src)">
+  
+</div><div class="gallery"><!-- Education -->
+  <img src="khushbu u .jpeg" class="education" onclick="openLightbox(this.src)">
+  <img src="khushbu v.jpeg" class="education" onclick="openLightbox(this.src)">
+
+  <!-- Women -->
+  <img src="khushbu w.jpeg" class="women" onclick="openLightbox(this.src)">
+  <img src="khushbu x.jpeg" class="women" onclick="openLightbox(this.src)">
+
+  <!-- Community -->
+  <img src="khushbu y.jpeg" class="community" onclick="openLightbox(this.src)">
+  
+</div><div class="gallery">
+
+  <!-- Education -->
+  <img src="khushbu z.jpeg" class="education" onclick="openLightbox(this.src)">
+  <img src="khushbu 3.jpeg" class="education" onclick="openLightbox(this.src)">
+
+  <!-- Women -->
+  <img src="khushbu 5.jpeg" class="women" onclick="openLightbox(this.src)">
+  <img src="khushbu 6.jpeg" class="women" onclick="openLightbox(this.src)">
+
+  <!-- Community -->
+  <img src="khushbu 7.jpeg" class="community" onclick="openLightbox(this.src)">
+  
+</div><div class="gallery">
+
+  <!-- Education -->
+  <img src="khushbu 8.jpeg" class="education" onclick="openLightbox(this.src)">
+  <img src="khushbu 4 .jpeg" class="education" onclick="openLightbox(this.src)">
+
+  <!-- Women -->
+  <img src="khushbu 10.jpeg" class="women" onclick="openLightbox(this.src)">
+  <img src="khushbu 9.jpeg" class="women" onclick="openLightbox(this.src)">
+
+  <!-- Community -->
+  <img src="khushbu 11.jpeg" class="community" onclick="openLightbox(this.src)">
+  
+</div>
+<!--new photos-->
+<div class="gallery">
+
+  <!-- Education -->
+  <img src="khushbu 12.jpeg" class="education" onclick="openLightbox(this.src)">
+  <img src="khushbu 13.jpeg" class="education" onclick="openLightbox(this.src)">
+
+  <!-- Women -->
+  <img src="khushbu 14.jpeg" class="women" onclick="openLightbox(this.src)">
+  <img src="khushbu 15.jpeg" class="women" onclick="openLightbox(this.src)">
+
+  <!-- Community -->
+  <img src="khushbu 16.jpeg" class="community" onclick="openLightbox(this.src)">
+ 
+</div>
+<!--new photos-->
+<div class="gallery">
+
+  <!-- Education -->
+  <img src="khushbu 17.jpeg" class="education" onclick="openLightbox(this.src)">
+  <img src="khushbu 22.jpeg" class="education" onclick="openLightbox(this.src)">
+
+  <!-- Women -->
+  <img src="khushbu 19.jpeg" class="women" onclick="openLightbox(this.src)">
+  <img src="khushbu 20.jpeg" class="women" onclick="openLightbox(this.src)">
+
+  <!-- Community -->
+  <img src="khushbu 21.jpeg" class="community" onclick="openLightbox(this.src)">
+ 
+</div>
+
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+
+
+<script>
+
+
+/* ===== LIGHTBOX ===== */
+function openLightbox(src) {
+  document.getElementById('lightbox').style.display = 'flex';
+  document.getElementById('lightbox-img').src = src;
+}
+
+function closeLightbox() {
+  document.getElementById('lightbox').style.display = 'none';
+}
+</script>
+
+</body>
+</html>
